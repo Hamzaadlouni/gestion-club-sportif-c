@@ -1,0 +1,13 @@
+# Programmes compilés
+club
+a.out
+*.o
+*.dSYM/
+
+# Données de l'application (personnelles)
+*.dat
+membres.txt
+
+# Fichiers du système
+.DS_Store
+Icon?
